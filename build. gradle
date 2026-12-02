@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.5.2' }
+
+android {
+    namespace 'com.lubega.jarvis'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.lubega.jarvis'
+        minSdk 26
+        targetSdk 30
+        versionCode 1
+        versionName '0.1'
+    }
+}
